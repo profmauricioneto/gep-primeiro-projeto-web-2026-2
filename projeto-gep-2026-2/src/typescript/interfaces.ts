@@ -45,4 +45,10 @@ const endereco: Endereco = {
     // cep: "6010011"
 }
 
+function apresentarEndereco(e: Endereco) {
+    return `Endereco: ${e.logradouro} ${e.nome}, ${e.numero} ${e.bairro} - ${e.cep}`
+}
+
+console.log(apresentarEndereco(endereco));
+
 console.log(endereco);

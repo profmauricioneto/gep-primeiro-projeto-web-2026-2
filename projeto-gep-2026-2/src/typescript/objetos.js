@@ -13,4 +13,3 @@ console.log(usuario.nome);
 for (let i = 0; i < 3; i++) {
     console.log(usuario.disciplinas[i]);
 }
-
