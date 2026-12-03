@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, type ChangeEvent} from "react";
 
 function Formulario() {
 
@@ -6,7 +6,7 @@ function Formulario() {
     const [email, setEmail] = useState("");
     const [erro, setErro] = useState("");
 
-    const handleInput = (e: Any) => {
+    const handleInput = (e: ChangeEvent<HTMLInputElement>) => {
         const {name, value} = e.target;
         if (name === "nome") setNome(value);
         else if (name === "email") setEmail(value);

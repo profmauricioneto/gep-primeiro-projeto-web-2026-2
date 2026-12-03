@@ -1,4 +1,4 @@
-import { type Tarefa } from "./types";
+import { type Tarefa } from "./types/types";
 import Cabecalho from "./components/Cabecalho";
 import ListaTarefas from "./components/ListaTarefas";
 

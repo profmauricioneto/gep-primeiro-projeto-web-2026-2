@@ -1,4 +1,4 @@
-import { type Tarefa } from "../types";
+import { type Tarefa } from "../types/types";
 import ItemTarefa from "./ItemTarefa";
 
 interface ListaTarefaProps {

@@ -1,4 +1,4 @@
-import { type Tarefa } from "../types.ts";
+import { type Tarefa } from "../types/types.ts";
 
 interface ItemTarefaProps {
   tarefa: Tarefa;
